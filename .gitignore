@@ -2,3 +2,8 @@
 config.json
 saved_searches.json
 qwen2.5-3b-instruct-q4_k_m.gguf
+
+.venv/
+.env
+__pycache__/
+*.pyc
